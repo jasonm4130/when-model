@@ -546,8 +546,8 @@ describe('Signals rows and pills', () => {
     const base = dashboard();
     const withSources = (down: string[]) => ({
       ...base,
-      sources: [SOURCE.hnLaunches, SOURCE.openai, SOURCE.deepmind, SOURCE.anthropic, SOURCE.xai].map(
-        (name) => (down.includes(name) ? { name, ok: false, error: 'down' } : { name, ok: true }),
+      sources: [SOURCE.hnLaunches, SOURCE.openai, SOURCE.deepmind, SOURCE.anthropic, SOURCE.xai].map((name) =>
+        down.includes(name) ? { name, ok: false, error: 'down' } : { name, ok: true },
       ),
     });
     const gaps = (html: string) => /<p class="lede"[^>]*>.*?<b[^>]*>([^<]*)<\/b>/s.exec(html)?.[1];
