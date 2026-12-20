@@ -27,7 +27,7 @@
     "brand": "tsx scripts/brand/render.mjs"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.3.2",
+    "@astrojs/cloudflare": "^15.0.0",
     "astro": "^7.3.3"
   },
   "devDependencies": {
